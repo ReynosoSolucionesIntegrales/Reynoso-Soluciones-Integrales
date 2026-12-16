@@ -422,6 +422,80 @@ footer p {font-size:13px;margin:5px}
   <p>Coordinamos cada servicio según las características, necesidades y ubicación del proyecto.</p>
 </section>
 
+  
+<section class="quote-section" id="cotizacion">
+  <div class="section-head">
+    <small>Estamos para atenderte</small>
+    <h2>Solicita tu cotización</h2>
+    <p>
+      Cuéntanos qué necesitas y dónde se encuentra tu proyecto.
+      Nos pondremos en contacto contigo para conocer más detalles.
+    </p>
+  </div>
+
+  <div style="max-width:700px;margin:25px auto;padding:25px;background:#ffffff;border-radius:14px;box-shadow:0 4px 18px rgba(0,0,0,0.10);">
+
+    <form id="cotizacionForm">
+
+      <label for="nombre">Nombre completo</label>
+      <input id="nombre" type="text" required
+        placeholder="Escribe tu nombre"
+        style="width:100%;padding:12px;margin:8px 0 18px;border:1px solid #ccc;border-radius:7px;">
+
+      <label for="servicio">Servicio que necesitas</label>
+      <select id="servicio" required
+        style="width:100%;padding:12px;margin:8px 0 18px;border:1px solid #ccc;border-radius:7px;">
+        <option value="">Selecciona un servicio</option>
+        <option>Asesoría agrícola y pecuaria</option>
+        <option>Construcción y obras civiles</option>
+        <option>Estructuras metálicas y soldadura</option>
+        <option>Agua y sistemas de riego</option>
+        <option>Electricidad y mantenimiento</option>
+        <option>Gestión y administración de proyectos</option>
+        <option>Otro servicio</option>
+      </select>
+
+      <label for="ubicacion">Ubicación del proyecto</label>
+      <input id="ubicacion" type="text" required
+        placeholder="Municipio y departamento"
+        style="width:100%;padding:12px;margin:8px 0 18px;border:1px solid #ccc;border-radius:7px;">
+
+      <label for="descripcion">Describe el trabajo que necesitas</label>
+      <textarea id="descripcion" required rows="5"
+        placeholder="Cuéntanos brevemente qué trabajo deseas realizar..."
+        style="width:100%;padding:12px;margin:8px 0 18px;border:1px solid #ccc;border-radius:7px;"></textarea>
+
+      <button type="submit"
+        style="width:100%;padding:15px;background:#176b43;color:white;border:0;border-radius:8px;font-size:16px;font-weight:bold;cursor:pointer;">
+        Enviar solicitud por WhatsApp
+      </button>
+
+    </form>
+  </div>
+</section>
+
+<script>
+document.getElementById("cotizacionForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const nombre = document.getElementById("nombre").value.trim();
+  const servicio = document.getElementById("servicio").value;
+  const ubicacion = document.getElementById("ubicacion").value.trim();
+  const descripcion = document.getElementById("descripcion").value.trim();
+
+  const mensaje =
+    "SOLICITUD DE COTIZACIÓN - REYNOSO SOLUCIONES INTEGRALES\n\n" +
+    "Nombre: " + nombre + "\n" +
+    "Servicio: " + servicio + "\n" +
+    "Ubicación: " + ubicacion + "\n" +
+    "Descripción: " + descripcion;
+
+  const url = "https://wa.me/50231756977?text=" + encodeURIComponent(mensaje);
+
+  window.open(url, "_blank");
+});
+</script>
+
 <section class="contact" id="contacto">
   <div class="section-head">
     <small>Estamos para ayudarte</small>
