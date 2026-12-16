@@ -141,6 +141,47 @@ footer p {font-size:13px;margin:5px}
   line-height: 1.5;
 }
 
+  
+.faq-section {
+  padding: 65px 20px;
+  background: #f5f7f5;
+}
+
+.faq-container {
+  max-width: 850px;
+  margin: 25px auto 0;
+}
+
+.faq-item {
+  background: #ffffff;
+  margin-bottom: 13px;
+  padding: 18px 20px;
+  border-radius: 10px;
+  border-left: 4px solid #c49a42;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.07);
+}
+
+.faq-item summary {
+  color: #174b35;
+  font-weight: bold;
+  cursor: pointer;
+  line-height: 1.5;
+}
+
+.faq-item p {
+  color: #555555;
+  line-height: 1.7;
+  margin: 14px 0 5px;
+}
+
+.faq-item a {
+  display: inline-block;
+  margin-top: 10px;
+  color: #176b43;
+  font-weight: bold;
+  text-decoration: none;
+}
+
 </style>
 </head>
 <body>
@@ -495,6 +536,52 @@ document.getElementById("cotizacionForm").addEventListener("submit", function(e)
   window.open(url, "_blank");
 });
 </script>
+
+  
+<section class="faq-section" id="preguntas">
+  <div class="section-head">
+    <small>Información para nuestros clientes</small>
+    <h2>Preguntas frecuentes</h2>
+    <p>Conoce más sobre nuestros servicios y nuestra forma de trabajar.</p>
+  </div>
+
+  <div class="faq-container">
+
+    <details class="faq-item">
+      <summary>¿En qué lugares de Guatemala prestan servicios?</summary>
+      <p>Brindamos atención en todo el territorio nacional, de acuerdo con las características y ubicación de cada proyecto.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>¿Cómo puedo solicitar una cotización?</summary>
+      <p>Puedes completar nuestro formulario de cotización o comunicarte directamente por WhatsApp. Cuéntanos qué necesitas y dónde se encuentra tu proyecto.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>¿Realizan visitas técnicas?</summary>
+      <p>Sí. Podemos coordinar visitas técnicas y evaluaciones en campo, según el tipo de servicio, ubicación y alcance del proyecto.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>¿Qué tipo de proyectos atienden?</summary>
+      <p>Atendemos proyectos agrícolas y pecuarios, construcción, obras civiles, estructuras metálicas, soldadura, agua, riego, electricidad y mantenimiento.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>¿Puedo solicitar un servicio personalizado?</summary>
+      <p>Sí. Evaluamos las necesidades de cada cliente para proponer soluciones técnicas de acuerdo con los requerimientos del proyecto.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>¿Cómo puedo comunicarme con ustedes?</summary>
+      <p>Puedes escribirnos directamente por WhatsApp al +502 3175-6977.</p>
+      <a href="https://wa.me/50231756977" target="_blank" rel="noopener">
+        Contactar por WhatsApp
+      </a>
+    </details>
+
+  </div>
+</section>
 
 <section class="contact" id="contacto">
   <div class="section-head">
