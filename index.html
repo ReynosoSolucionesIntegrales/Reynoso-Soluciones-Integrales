@@ -1,0 +1,250 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Reynoso Soluciones Integrales. Asesoría agrícola, construcción, estructuras metálicas, soldadura, agua y sistemas de riego en Guatemala.">
+<title>Reynoso Soluciones Integrales | Guatemala</title>
+<style>
+:root {
+  --verde:#173d2b;
+  --verde2:#24563c;
+  --dorado:#c49a45;
+  --claro:#f5f6f2;
+  --texto:#26332b;
+}
+* { box-sizing:border-box; margin:0; padding:0; }
+html { scroll-behavior:smooth; }
+body {
+  font-family:Arial, sans-serif;
+  color:var(--texto);
+  line-height:1.6;
+}
+header {
+  background:var(--verde);
+  color:white;
+  padding:18px 7%;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:15px;
+}
+.logo { font-size:21px; font-weight:bold; }
+.logo span { color:var(--dorado); }
+nav { display:flex; flex-wrap:wrap; gap:18px; }
+nav a { color:white; text-decoration:none; font-size:14px; }
+nav a:hover { color:var(--dorado); }
+.hero {
+  background:linear-gradient(110deg,rgba(13,43,29,.94),rgba(13,43,29,.65)),
+  url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1800&q=85') center/cover;
+  color:white;
+  padding:105px 8%;
+  min-height:480px;
+  display:flex;
+  align-items:center;
+}
+.hero-content { max-width:760px; }
+.hero h1 { font-size:clamp(34px,5vw,56px); line-height:1.12; margin-bottom:20px; }
+.hero h1 span { color:var(--dorado); }
+.hero p { font-size:19px; max-width:650px; margin-bottom:28px; }
+.btn {
+  display:inline-block;
+  background:var(--dorado);
+  color:#172b20;
+  padding:13px 24px;
+  border-radius:5px;
+  text-decoration:none;
+  font-weight:bold;
+}
+.btn:hover { background:#dfbd77; }
+section { padding:70px 8%; }
+.section-title { text-align:center; margin-bottom:38px; }
+.section-title h2 { color:var(--verde); font-size:32px; margin-bottom:10px; }
+.section-title p { color:#66736a; }
+.about {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:40px;
+  align-items:center;
+}
+.about h2 { color:var(--verde); font-size:30px; margin-bottom:16px; }
+.about-visual {
+  min-height:300px;
+  border-radius:12px;
+  background:linear-gradient(135deg,#214d35,#9c874c);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  color:white;
+  text-align:center;
+  padding:30px;
+}
+.about-visual strong { font-size:27px; }
+.services { background:var(--claro); }
+.cards {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:22px;
+}
+.card {
+  background:white;
+  padding:27px;
+  border-radius:9px;
+  border-bottom:4px solid var(--dorado);
+  box-shadow:0 5px 18px rgba(0,0,0,.06);
+}
+.card .icon { font-size:34px; margin-bottom:12px; }
+.card h3 { color:var(--verde); margin-bottom:10px; }
+.projects-note {
+  max-width:850px;
+  margin:auto;
+  background:var(--claro);
+  padding:30px;
+  border-radius:10px;
+  text-align:center;
+}
+.coverage {
+  background:var(--verde);
+  color:white;
+  text-align:center;
+}
+.coverage h2 { font-size:32px; margin-bottom:12px; }
+.coverage strong { color:var(--dorado); }
+.contact {
+  background:var(--claro);
+  text-align:center;
+}
+.contact h2 { color:var(--verde); font-size:32px; margin-bottom:15px; }
+.contact p { max-width:700px; margin:0 auto 22px; }
+footer {
+  background:#10291d;
+  color:#e9eee9;
+  padding:25px 8%;
+  text-align:center;
+  font-size:14px;
+}
+footer span { color:var(--dorado); }
+@media(max-width:700px) {
+  header { justify-content:center; text-align:center; }
+  nav { justify-content:center; }
+  .hero { padding:75px 7%; }
+  .about { grid-template-columns:1fr; }
+  section { padding:55px 7%; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">REYNOSO <span>SOLUCIONES INTEGRALES</span></div>
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-content">
+    <h1>Soluciones integrales para construir un <span>mejor futuro.</span></h1>
+    <p>Asesoría agrícola, construcción, estructuras metálicas, sistemas de agua y servicios técnicos para proyectos en toda Guatemala.</p>
+    <a class="btn" href="#contacto">Solicitar información</a>
+  </div>
+</section>
+
+<section id="nosotros">
+  <div class="about">
+    <div>
+      <h2>Experiencia, compromiso y soluciones.</h2>
+      <p>REYNOSO SOLUCIONES INTEGRALES es una propuesta de servicios profesionales orientada al desarrollo de proyectos agrícolas, pecuarios, de construcción e infraestructura.</p>
+      <br>
+      <p>Trabajamos con planificación, responsabilidad y atención a las necesidades de cada cliente, coordinando los recursos y actividades para alcanzar resultados de calidad.</p>
+      <br>
+      <p>Nuestra dirección técnica está respaldada por formación en Ingeniería Agronómica, productividad agrícola y administración de empresas.</p>
+    </div>
+    <div class="about-visual">
+      <strong>EL CAMPO, LA CONSTRUCCIÓN Y EL METAL NOS MUEVEN.</strong>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="servicios">
+  <div class="section-title">
+    <h2>Nuestros servicios</h2>
+    <p>Soluciones para el sector agrícola, industrial, comercial y residencial.</p>
+  </div>
+  <div class="cards">
+    <article class="card">
+      <div class="icon">🌱</div>
+      <h3>Asesoría agrícola y pecuaria</h3>
+      <p>Planificación, manejo de cultivos, asistencia técnica, productividad y gestión de proyectos agropecuarios.</p>
+    </article>
+    <article class="card">
+      <div class="icon">🏗️</div>
+      <h3>Construcción y obra civil</h3>
+      <p>Coordinación y ejecución de trabajos de construcción, remodelación, mantenimiento e infraestructura.</p>
+    </article>
+    <article class="card">
+      <div class="icon">⚙️</div>
+      <h3>Estructuras metálicas</h3>
+      <p>Fabricación, soldadura, montaje y mantenimiento de estructuras y elementos metálicos.</p>
+    </article>
+    <article class="card">
+      <div class="icon">💧</div>
+      <h3>Agua y sistemas de riego</h3>
+      <p>Asesoría en recursos hídricos, conducción de agua, sistemas de riego y servicios técnicos relacionados con pozos.</p>
+    </article>
+    <article class="card">
+      <div class="icon">🔌</div>
+      <h3>Electricidad y mantenimiento</h3>
+      <p>Servicios de instalaciones eléctricas, mantenimiento y apoyo técnico para infraestructura.</p>
+    </article>
+    <article class="card">
+      <div class="icon">📋</div>
+      <h3>Gestión de proyectos</h3>
+      <p>Planificación, presupuestos, coordinación de personal, seguimiento de actividades y control operativo.</p>
+    </article>
+  </div>
+</section>
+
+<section id="proyectos">
+  <div class="section-title">
+    <h2>Experiencia en proyectos</h2>
+    <p>Trabajo coordinado con enfoque en planificación, ejecución y resultados.</p>
+  </div>
+  <div class="projects-note">
+    <h3>Proyectos agrícolas, pecuarios y de infraestructura</h3>
+    <p>Contamos con experiencia en coordinación de trabajos de infraestructura, mejoramiento de instalaciones, cubiertas, acabados, sistemas de agua y proyectos productivos.</p>
+    <p><strong>Próximamente:</strong> galería fotográfica de proyectos y trabajos realizados.</p>
+    <p><em>Las fotografías de cada proyecto se incorporarán una vez seleccionadas y verificadas.</em></p>
+  </div>
+</section>
+
+<section class="coverage">
+  <h2>Cobertura a nivel nacional</h2>
+  <p>Atendemos consultas y propuestas de proyectos en <strong>todo Guatemala</strong>.</p>
+  <p>Coordinamos cada servicio según las características y ubicación del proyecto.</p>
+</section>
+
+<section class="contact" id="contacto">
+  <h2>Hablemos de tu proyecto</h2>
+  <p>¿Necesitas asesoría agrícola, construcción, estructuras metálicas, riego o mantenimiento? Estamos disponibles para conocer tus necesidades y preparar una propuesta.</p>
+  <a class="btn" href="mailto:">Solicitar cotización</a>
+  <p style="margin-top:20px;font-size:14px;">Los datos de teléfono, WhatsApp y correo se agregarán al confirmar los medios oficiales de contacto.</p>
+</section>
+</main>
+
+<footer>
+  <p><span>REYNOSO SOLUCIONES INTEGRALES</span></p>
+  <p>El campo, la construcción y el metal nos mueven.</p>
+  <p>Guatemala | Atención de proyectos a nivel nacional</p>
+  <p>© 2026 Reynoso Soluciones Integrales. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
