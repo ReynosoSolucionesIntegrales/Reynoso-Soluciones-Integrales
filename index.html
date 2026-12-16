@@ -4,141 +4,114 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Reynoso Soluciones Integrales. Asesoría agrícola, construcción, estructuras metálicas, soldadura, agua y sistemas de riego en Guatemala.">
+<meta name="description" content="Reynoso Soluciones Integrales. Servicios agrícolas, construcción, estructuras metálicas, agua, riego y mantenimiento en Guatemala.">
 <title>Reynoso Soluciones Integrales | Guatemala</title>
 <style>
 :root {
-  --verde:#173d2b;
-  --verde2:#24563c;
-  --dorado:#c49a45;
-  --claro:#f5f6f2;
-  --texto:#26332b;
+  --green:#153c2b;
+  --green2:#24563c;
+  --gold:#c49a45;
+  --cream:#f5f5ef;
+  --dark:#202b25;
+  --white:#fff;
 }
-* { box-sizing:border-box; margin:0; padding:0; }
-html { scroll-behavior:smooth; }
-body {
-  font-family:Arial, sans-serif;
-  color:var(--texto);
-  line-height:1.6;
-}
+* {box-sizing:border-box;margin:0;padding:0}
+html {scroll-behavior:smooth}
+body {font-family:Arial,sans-serif;color:var(--dark);line-height:1.65}
+a {text-decoration:none}
 header {
-  background:var(--verde);
-  color:white;
-  padding:18px 7%;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  flex-wrap:wrap;
-  gap:15px;
+  background:var(--green);color:white;padding:17px 7%;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:20px;flex-wrap:wrap;
 }
-.logo { font-size:21px; font-weight:bold; }
-.logo span { color:var(--dorado); }
-nav { display:flex; flex-wrap:wrap; gap:18px; }
-nav a { color:white; text-decoration:none; font-size:14px; }
-nav a:hover { color:var(--dorado); }
+.brand {font-size:19px;font-weight:800;letter-spacing:.5px}
+.brand span {color:var(--gold)}
+nav {display:flex;gap:20px;flex-wrap:wrap}
+nav a {color:white;font-size:14px}
+nav a:hover {color:var(--gold)}
 .hero {
-  background:linear-gradient(110deg,rgba(13,43,29,.94),rgba(13,43,29,.65)),
-  url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1800&q=85') center/cover;
-  color:white;
-  padding:105px 8%;
-  min-height:480px;
-  display:flex;
-  align-items:center;
+  min-height:570px;display:flex;align-items:center;
+  padding:90px 8%;color:white;
+  background:linear-gradient(90deg,rgba(12,39,26,.94),rgba(12,39,26,.52)),
+  url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1900&q=85') center/cover;
 }
-.hero-content { max-width:760px; }
-.hero h1 { font-size:clamp(34px,5vw,56px); line-height:1.12; margin-bottom:20px; }
-.hero h1 span { color:var(--dorado); }
-.hero p { font-size:19px; max-width:650px; margin-bottom:28px; }
+.hero-content {max-width:760px}
+.eyebrow {color:var(--gold);font-weight:bold;letter-spacing:2px;text-transform:uppercase;font-size:13px}
+.hero h1 {font-size:clamp(38px,6vw,65px);line-height:1.1;margin:17px 0}
+.hero h1 span {color:var(--gold)}
+.hero p {font-size:18px;max-width:650px;margin-bottom:30px;color:#f0f0ed}
 .btn {
-  display:inline-block;
-  background:var(--dorado);
-  color:#172b20;
-  padding:13px 24px;
-  border-radius:5px;
-  text-decoration:none;
-  font-weight:bold;
+  display:inline-block;background:var(--gold);color:#17291e;
+  padding:14px 24px;border-radius:4px;font-weight:bold;
+  transition:.2s;margin:5px 8px 5px 0;
 }
-.btn:hover { background:#dfbd77; }
-section { padding:70px 8%; }
-.section-title { text-align:center; margin-bottom:38px; }
-.section-title h2 { color:var(--verde); font-size:32px; margin-bottom:10px; }
-.section-title p { color:#66736a; }
-.about {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:40px;
-  align-items:center;
+.btn:hover {background:#dfbd78;transform:translateY(-2px)}
+.btn-outline {border:1px solid white;color:white;background:transparent}
+section {padding:78px 8%}
+.section-head {text-align:center;max-width:760px;margin:0 auto 42px}
+.section-head small {color:var(--gold);font-weight:bold;letter-spacing:2px;text-transform:uppercase}
+.section-head h2 {font-size:34px;color:var(--green);margin:8px 0}
+.section-head p {color:#66736a}
+.about {display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.about h2 {font-size:34px;color:var(--green);line-height:1.2;margin:12px 0 18px}
+.about-image {
+  min-height:350px;border-radius:8px;
+  background:linear-gradient(0deg,rgba(15,45,30,.25),rgba(15,45,30,.05)),
+  url('https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1000&q=85') center/cover;
 }
-.about h2 { color:var(--verde); font-size:30px; margin-bottom:16px; }
-.about-visual {
-  min-height:300px;
-  border-radius:12px;
-  background:linear-gradient(135deg,#214d35,#9c874c);
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  color:white;
-  text-align:center;
-  padding:30px;
+.about-tag {display:inline-block;background:#eee6d4;color:var(--green);padding:7px 13px;border-radius:3px;font-weight:bold;font-size:13px}
+.services {background:var(--cream)}
+.cards {display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card {background:white;border-radius:7px;overflow:hidden;box-shadow:0 8px 25px rgba(0,0,0,.07);transition:.2s}
+.card:hover {transform:translateY(-5px)}
+.card img {width:100%;height:190px;object-fit:cover;display:block}
+.card-body {padding:23px}
+.card h3 {color:var(--green);font-size:20px;margin-bottom:9px}
+.card p {font-size:14px;color:#5e6961}
+.card a {display:inline-block;color:var(--green2);font-weight:bold;font-size:13px;margin-top:15px}
+.projects {background:white}
+.project-box {
+  background:var(--cream);border-left:5px solid var(--gold);
+  padding:30px;border-radius:5px;max-width:900px;margin:auto;
 }
-.about-visual strong { font-size:27px; }
-.services { background:var(--claro); }
-.cards {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:22px;
+.project-box h3 {color:var(--green);margin-bottom:10px}
+.project-box p {margin-bottom:8px}
+.note {font-size:13px;color:#66736a;font-style:italic;margin-top:15px}
+.coverage {background:var(--green);color:white;text-align:center}
+.coverage h2 {font-size:34px;margin-bottom:12px}
+.coverage strong {color:var(--gold)}
+.coverage p {max-width:700px;margin:8px auto}
+.contact {background:var(--cream);text-align:center}
+.contact h2 {font-size:35px;color:var(--green);margin-bottom:12px}
+.contact p {max-width:700px;margin:0 auto 20px}
+.contact-number {font-weight:bold;color:var(--green);font-size:19px;margin:15px}
+footer {background:#10291d;color:#e5ebe5;padding:30px 8%;text-align:center}
+footer strong {color:var(--gold)}
+footer p {font-size:13px;margin:5px}
+.whatsapp-float {
+  position:fixed;right:22px;bottom:22px;z-index:10;
+  background:#20b85a;color:white;padding:14px 19px;
+  border-radius:40px;font-weight:bold;box-shadow:0 4px 18px #0004;
 }
-.card {
-  background:white;
-  padding:27px;
-  border-radius:9px;
-  border-bottom:4px solid var(--dorado);
-  box-shadow:0 5px 18px rgba(0,0,0,.06);
+@media(max-width:850px) {
+  .cards {grid-template-columns:repeat(2,1fr)}
+  .about {grid-template-columns:1fr}
 }
-.card .icon { font-size:34px; margin-bottom:12px; }
-.card h3 { color:var(--verde); margin-bottom:10px; }
-.projects-note {
-  max-width:850px;
-  margin:auto;
-  background:var(--claro);
-  padding:30px;
-  border-radius:10px;
-  text-align:center;
-}
-.coverage {
-  background:var(--verde);
-  color:white;
-  text-align:center;
-}
-.coverage h2 { font-size:32px; margin-bottom:12px; }
-.coverage strong { color:var(--dorado); }
-.contact {
-  background:var(--claro);
-  text-align:center;
-}
-.contact h2 { color:var(--verde); font-size:32px; margin-bottom:15px; }
-.contact p { max-width:700px; margin:0 auto 22px; }
-footer {
-  background:#10291d;
-  color:#e9eee9;
-  padding:25px 8%;
-  text-align:center;
-  font-size:14px;
-}
-footer span { color:var(--dorado); }
-@media(max-width:700px) {
-  header { justify-content:center; text-align:center; }
-  nav { justify-content:center; }
-  .hero { padding:75px 7%; }
-  .about { grid-template-columns:1fr; }
-  section { padding:55px 7%; }
+@media(max-width:600px) {
+  header {justify-content:center;text-align:center}
+  nav {justify-content:center;gap:13px}
+  .hero {padding:75px 7%;min-height:520px}
+  section {padding:58px 7%}
+  .cards {grid-template-columns:1fr}
+  .section-head h2,.contact h2,.coverage h2 {font-size:29px}
+  .whatsapp-float {right:12px;bottom:12px;padding:12px 15px}
 }
 </style>
 </head>
 <body>
 
 <header>
-  <div class="logo">REYNOSO <span>SOLUCIONES INTEGRALES</span></div>
+  <div class="brand">REYNOSO <span>SOLUCIONES INTEGRALES</span></div>
   <nav>
     <a href="#inicio">Inicio</a>
     <a href="#nosotros">Nosotros</a>
@@ -151,100 +124,126 @@ footer span { color:var(--dorado); }
 <main>
 <section class="hero" id="inicio">
   <div class="hero-content">
-    <h1>Soluciones integrales para construir un <span>mejor futuro.</span></h1>
-    <p>Asesoría agrícola, construcción, estructuras metálicas, sistemas de agua y servicios técnicos para proyectos en toda Guatemala.</p>
-    <a class="btn" href="#contacto">Solicitar información</a>
+    <div class="eyebrow">Soluciones profesionales en Guatemala</div>
+    <h1>Convertimos tus proyectos en <span>resultados.</span></h1>
+    <p>Asesoría agrícola, construcción, estructuras metálicas, sistemas de agua y servicios técnicos integrales. Planificación, compromiso y soluciones para cada proyecto.</p>
+    <a class="btn" href="https://wa.me/50231756977?text=Hola,%20deseo%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank">Solicitar cotización</a>
+    <a class="btn btn-outline" href="#servicios">Conocer servicios</a>
   </div>
 </section>
 
 <section id="nosotros">
   <div class="about">
     <div>
-      <h2>Experiencia, compromiso y soluciones.</h2>
-      <p>REYNOSO SOLUCIONES INTEGRALES es una propuesta de servicios profesionales orientada al desarrollo de proyectos agrícolas, pecuarios, de construcción e infraestructura.</p>
+      <span class="about-tag">QUIÉNES SOMOS</span>
+      <h2>Experiencia técnica al servicio de tus proyectos.</h2>
+      <p>REYNOSO SOLUCIONES INTEGRALES es una iniciativa profesional dedicada a la asesoría y coordinación de proyectos agrícolas, pecuarios, de construcción e infraestructura.</p>
       <br>
-      <p>Trabajamos con planificación, responsabilidad y atención a las necesidades de cada cliente, coordinando los recursos y actividades para alcanzar resultados de calidad.</p>
+      <p>Trabajamos con planificación, responsabilidad y atención a las necesidades de cada cliente, integrando conocimientos técnicos y administrativos para desarrollar soluciones funcionales.</p>
       <br>
-      <p>Nuestra dirección técnica está respaldada por formación en Ingeniería Agronómica, productividad agrícola y administración de empresas.</p>
+      <p>Dirección técnica respaldada por formación en Ingeniería Agronómica, productividad agrícola y administración de empresas.</p>
     </div>
-    <div class="about-visual">
-      <strong>EL CAMPO, LA CONSTRUCCIÓN Y EL METAL NOS MUEVEN.</strong>
-    </div>
+    <div class="about-image" role="img" aria-label="Imagen ilustrativa de actividad agroindustrial"></div>
   </div>
 </section>
 
 <section class="services" id="servicios">
-  <div class="section-title">
+  <div class="section-head">
+    <small>Lo que hacemos</small>
     <h2>Nuestros servicios</h2>
-    <p>Soluciones para el sector agrícola, industrial, comercial y residencial.</p>
+    <p>Atención integral para actividades productivas, infraestructura y proyectos técnicos.</p>
   </div>
   <div class="cards">
     <article class="card">
-      <div class="icon">🌱</div>
-      <h3>Asesoría agrícola y pecuaria</h3>
-      <p>Planificación, manejo de cultivos, asistencia técnica, productividad y gestión de proyectos agropecuarios.</p>
+      <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80" alt="Paisaje agrícola ilustrativo">
+      <div class="card-body">
+        <h3>Asesoría agrícola y pecuaria</h3>
+        <p>Planificación productiva, manejo de cultivos, asistencia técnica, productividad y gestión de proyectos agropecuarios.</p>
+        <a href="https://wa.me/50231756977?text=Hola,%20deseo%20informaci%C3%B3n%20sobre%20asesor%C3%ADa%20agr%C3%ADcola%20y%20pecuaria." target="_blank">Consultar servicio →</a>
+      </div>
     </article>
     <article class="card">
-      <div class="icon">🏗️</div>
-      <h3>Construcción y obra civil</h3>
-      <p>Coordinación y ejecución de trabajos de construcción, remodelación, mantenimiento e infraestructura.</p>
+      <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80" alt="Construcción ilustrativa">
+      <div class="card-body">
+        <h3>Construcción y obra civil</h3>
+        <p>Coordinación de construcción, remodelación, mantenimiento, mejoramiento de instalaciones e infraestructura.</p>
+        <a href="https://wa.me/50231756977?text=Hola,%20deseo%20informaci%C3%B3n%20sobre%20construcci%C3%B3n%20y%20obra%20civil." target="_blank">Consultar servicio →</a>
+      </div>
     </article>
     <article class="card">
-      <div class="icon">⚙️</div>
-      <h3>Estructuras metálicas</h3>
-      <p>Fabricación, soldadura, montaje y mantenimiento de estructuras y elementos metálicos.</p>
+      <img src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80" alt="Trabajo de metal ilustrativo">
+      <div class="card-body">
+        <h3>Estructuras metálicas y soldadura</h3>
+        <p>Fabricación, soldadura, montaje y mantenimiento de estructuras y elementos metálicos.</p>
+        <a href="https://wa.me/50231756977?text=Hola,%20deseo%20informaci%C3%B3n%20sobre%20estructuras%20met%C3%A1licas%20y%20soldadura." target="_blank">Consultar servicio →</a>
+      </div>
     </article>
     <article class="card">
-      <div class="icon">💧</div>
-      <h3>Agua y sistemas de riego</h3>
-      <p>Asesoría en recursos hídricos, conducción de agua, sistemas de riego y servicios técnicos relacionados con pozos.</p>
+      <img src="https://images.unsplash.com/photo-1560693225-b8507d383c1b?auto=format&fit=crop&w=800&q=80" alt="Sistema de riego ilustrativo">
+      <div class="card-body">
+        <h3>Agua y sistemas de riego</h3>
+        <p>Asesoría en recursos hídricos, conducción de agua, sistemas de riego y servicios técnicos relacionados con pozos.</p>
+        <a href="https://wa.me/50231756977?text=Hola,%20deseo%20informaci%C3%B3n%20sobre%20agua%20y%20sistemas%20de%20riego." target="_blank">Consultar servicio →</a>
+      </div>
     </article>
     <article class="card">
-      <div class="icon">🔌</div>
-      <h3>Electricidad y mantenimiento</h3>
-      <p>Servicios de instalaciones eléctricas, mantenimiento y apoyo técnico para infraestructura.</p>
+      <img src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80" alt="Instalación técnica ilustrativa">
+      <div class="card-body">
+        <h3>Electricidad y mantenimiento</h3>
+        <p>Servicios de instalaciones eléctricas, mantenimiento y apoyo técnico para infraestructura.</p>
+        <a href="https://wa.me/50231756977?text=Hola,%20deseo%20informaci%C3%B3n%20sobre%20electricidad%20y%20mantenimiento." target="_blank">Consultar servicio →</a>
+      </div>
     </article>
     <article class="card">
-      <div class="icon">📋</div>
-      <h3>Gestión de proyectos</h3>
-      <p>Planificación, presupuestos, coordinación de personal, seguimiento de actividades y control operativo.</p>
+      <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80" alt="Planificación de proyectos ilustrativa">
+      <div class="card-body">
+        <h3>Gestión de proyectos</h3>
+        <p>Planificación, presupuestos, coordinación de personal, seguimiento de actividades y control operativo.</p>
+        <a href="https://wa.me/50231756977?text=Hola,%20deseo%20informaci%C3%B3n%20sobre%20gesti%C3%B3n%20de%20proyectos." target="_blank">Consultar servicio →</a>
+      </div>
     </article>
   </div>
 </section>
 
-<section id="proyectos">
-  <div class="section-title">
-    <h2>Experiencia en proyectos</h2>
-    <p>Trabajo coordinado con enfoque en planificación, ejecución y resultados.</p>
+<section class="projects" id="proyectos">
+  <div class="section-head">
+    <small>Nuestra experiencia</small>
+    <h2>Proyectos y trabajos</h2>
+    <p>Experiencia en coordinación y desarrollo de proyectos productivos y de infraestructura.</p>
   </div>
-  <div class="projects-note">
-    <h3>Proyectos agrícolas, pecuarios y de infraestructura</h3>
-    <p>Contamos con experiencia en coordinación de trabajos de infraestructura, mejoramiento de instalaciones, cubiertas, acabados, sistemas de agua y proyectos productivos.</p>
-    <p><strong>Próximamente:</strong> galería fotográfica de proyectos y trabajos realizados.</p>
-    <p><em>Las fotografías de cada proyecto se incorporarán una vez seleccionadas y verificadas.</em></p>
+  <div class="project-box">
+    <h3>Experiencia en proyectos agrícolas y de infraestructura</h3>
+    <p>Participación en planificación, coordinación y ejecución de trabajos de mejoramiento de instalaciones, cubiertas, acabados, sistemas de agua y proyectos productivos.</p>
+    <p>Estamos preparando una galería con fotografías de proyectos reales para mostrar el alcance de los trabajos realizados.</p>
+    <p class="note">Las fotografías utilizadas en esta primera versión son ilustrativas y no representan necesariamente obras ejecutadas por nosotros. Se sustituirán por imágenes propias verificadas.</p>
   </div>
 </section>
 
 <section class="coverage">
-  <h2>Cobertura a nivel nacional</h2>
-  <p>Atendemos consultas y propuestas de proyectos en <strong>todo Guatemala</strong>.</p>
-  <p>Coordinamos cada servicio según las características y ubicación del proyecto.</p>
+  <h2>Cobertura en <strong>toda Guatemala</strong></h2>
+  <p>Atendemos consultas y propuestas de proyectos a nivel nacional.</p>
+  <p>Coordinamos cada servicio según las características, necesidades y ubicación del proyecto.</p>
 </section>
 
 <section class="contact" id="contacto">
-  <h2>Hablemos de tu proyecto</h2>
-  <p>¿Necesitas asesoría agrícola, construcción, estructuras metálicas, riego o mantenimiento? Estamos disponibles para conocer tus necesidades y preparar una propuesta.</p>
-  <a class="btn" href="mailto:">Solicitar cotización</a>
-  <p style="margin-top:20px;font-size:14px;">Los datos de teléfono, WhatsApp y correo se agregarán al confirmar los medios oficiales de contacto.</p>
+  <div class="section-head">
+    <small>Estamos para ayudarte</small>
+    <h2>Cuéntanos sobre tu proyecto</h2>
+    <p>Contáctanos para solicitar información, coordinar una visita o preparar una cotización.</p>
+  </div>
+  <p class="contact-number">WhatsApp: +502 3175-6977</p>
+  <a class="btn" href="https://wa.me/50231756977?text=Hola,%20me%20gustar%C3%ADa%20solicitar%20una%20cotizaci%C3%B3n." target="_blank">Escribir por WhatsApp</a>
 </section>
 </main>
 
 <footer>
-  <p><span>REYNOSO SOLUCIONES INTEGRALES</span></p>
+  <p><strong>REYNOSO SOLUCIONES INTEGRALES</strong></p>
   <p>El campo, la construcción y el metal nos mueven.</p>
   <p>Guatemala | Atención de proyectos a nivel nacional</p>
   <p>© 2026 Reynoso Soluciones Integrales. Todos los derechos reservados.</p>
 </footer>
+
+<a class="whatsapp-float" href="https://wa.me/50231756977?text=Hola,%20deseo%20informaci%C3%B3n%20sobre%20sus%20servicios." target="_blank" aria-label="Contactar por WhatsApp">WhatsApp</a>
 
 </body>
 </html>
